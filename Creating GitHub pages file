@@ -1,0 +1,20 @@
+mkdir GPO && cd GPO
+echo "<DOCTYPE
+html><html><head><title>GPO</title><link
+rel='stylesheet" href="style.css"></
+head><body><h1><Hello </h1><script
+src='app.js'></script></body></html>"
+index.html
+echo
+"body}font-family:Arial;text-align:center; background: #f4f4f4}" > style.css
+echo "console.log('App Loaded');" >
+app.js
+echo "console.log('server file');">
+server.js
+git init
+git branch -M main
+git remote add origin
+https://nipov.github.io/GPO
+git add .
+git commit -m "initial commit"
+git push -u origin main
